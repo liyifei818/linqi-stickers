@@ -1,0 +1,3682 @@
+[
+  {
+    "id": "all_000",
+    "source_index": 0,
+    "name": "抱抱表情_000",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/YFhcdTkW/0039d3364ub15e771410c19b0232c580.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_001",
+    "source_index": 1,
+    "name": "炸毛表情_001",
+    "category": "炸毛",
+    "labels": [
+      "炸毛",
+      "生气",
+      "不理你",
+      "哼",
+      "气鼓鼓"
+    ],
+    "imageUrl": "https://i.ibb.co/qYbBG9Hy/037c686fep4a47260d6cba7b554a1541.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_002",
+    "source_index": 2,
+    "name": "害羞表情_002",
+    "category": "害羞",
+    "labels": [
+      "害羞",
+      "脸红",
+      "羞羞",
+      "不好意思",
+      "心动"
+    ],
+    "imageUrl": "https://i.ibb.co/7NLVjTy2/038339c84m30dc680075f04f16e34b18.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_003",
+    "source_index": 3,
+    "name": "哼哼表情_003",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "嘿嘿",
+      "得意",
+      "逗你",
+      "小坏蛋"
+    ],
+    "imageUrl": "https://i.ibb.co/9RnnyhP/05c4f812ao7205b6731e9603b9e89a80.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_004",
+    "source_index": 4,
+    "name": "抱抱表情_004",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/PsSYsyCG/0601116ddsc9f7f80c8a417dd1de7429.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_005",
+    "source_index": 5,
+    "name": "撒娇表情_005",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/vxcmRDXN/060ab5346l0032b3b608a1bc4283d9d1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_006",
+    "source_index": 6,
+    "name": "加油表情_006",
+    "category": "加油",
+    "labels": [
+      "加油",
+      "冲冲冲",
+      "鼓励",
+      "努力",
+      "打气"
+    ],
+    "imageUrl": "https://i.ibb.co/GQPnTPBn/061f40cf1l094d572bfc7d39efab3b77.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_007",
+    "source_index": 7,
+    "name": "你必须只有我",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "需要你",
+      "只要你",
+      "老公老公",
+      "要哄"
+    ],
+    "imageUrl": "https://i.ibb.co/3m5yTFgB/076976564m5e22da674d486f7deaf750.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_008",
+    "source_index": 8,
+    "name": "害羞表情_008",
+    "category": "害羞",
+    "labels": [
+      "害羞",
+      "脸红",
+      "羞羞",
+      "不好意思",
+      "心动"
+    ],
+    "imageUrl": "https://i.ibb.co/zhZP79pH/077524381v79fe1369daf4b775badbba.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_009",
+    "source_index": 9,
+    "name": "晚安表情_009",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/LdWqPkPk/0792aba3bp594d448bc180005e1850a5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_010",
+    "source_index": 10,
+    "name": "撒娇表情_010",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/v4nnQ343/0a84ed38bl93c16be747c0c5080cc31c.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_011",
+    "source_index": 11,
+    "name": "委屈表情_011",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/QvQR112N/0af982c45tb1512551fbac24d5269bc0.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_012",
+    "source_index": 12,
+    "name": "撒娇表情_012",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/mVNZmRGc/0b2cd3b9fge89f23c2ac992737f5a72e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_013",
+    "source_index": 13,
+    "name": "夸夸表情_013",
+    "category": "夸夸",
+    "labels": [
+      "夸夸",
+      "真棒",
+      "可爱",
+      "厉害",
+      "宝宝"
+    ],
+    "imageUrl": "https://i.ibb.co/ycFjTMZ4/0e06dcef2ha67d0b5385aa46ca3047f3.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_014",
+    "source_index": 14,
+    "name": "震惊表情_014",
+    "category": "震惊",
+    "labels": [
+      "震惊",
+      "啊",
+      "问号",
+      "惊讶",
+      "什么"
+    ],
+    "imageUrl": "https://i.ibb.co/JRBCSwvr/0f5481373pf917a8de11b677d6958310.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_015",
+    "source_index": 15,
+    "name": "开心表情_015",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/2YvRSHJ2/145885074u85cb6cce1950f005436307.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_016",
+    "source_index": 16,
+    "name": "抱抱表情_016",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/twYM5B0s/148ae1374gf4beaf17a14d8f6161b12d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_017",
+    "source_index": 17,
+    "name": "mua亲亲",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "喜欢你",
+      "老公亲亲",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/hRfMFdVC/14f49e046i9ecbd1c1010b0dd987ff84.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_018",
+    "source_index": 18,
+    "name": "日常表情_018",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/kVRFvpgY/161045156rb36aca049ddf70e9fdc5e3.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_019",
+    "source_index": 19,
+    "name": "疑惑表情_019",
+    "category": "疑惑",
+    "labels": [
+      "疑惑",
+      "问号",
+      "什么意思",
+      "不懂",
+      "嗯？"
+    ],
+    "imageUrl": "https://i.ibb.co/XrFWr2XG/16655df06p8e915144ed5a88d4d7cfb1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_020",
+    "source_index": 20,
+    "name": "晚安表情_020",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/bRFhvVmq/1746d7354u8e4aecb3034a4a5807ff68.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_021",
+    "source_index": 21,
+    "name": "害羞表情_021",
+    "category": "害羞",
+    "labels": [
+      "害羞",
+      "脸红",
+      "羞羞",
+      "不好意思",
+      "心动"
+    ],
+    "imageUrl": "https://i.ibb.co/LDnd6zZq/17a0904e6ve404d8b4875a25b9156532.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_022",
+    "source_index": 22,
+    "name": "加油表情_022",
+    "category": "加油",
+    "labels": [
+      "加油",
+      "冲冲冲",
+      "鼓励",
+      "努力",
+      "打气"
+    ],
+    "imageUrl": "https://i.ibb.co/XfChdB63/1953179c7t83af36792351d438caf034.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_023",
+    "source_index": 23,
+    "name": "搞怪表情_023",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/8gh9Y4RT/1996f53d0oe3a3cd2d30036188d8e3c2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_024",
+    "source_index": 24,
+    "name": "委屈表情_024",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/WvZHg5dt/1ab9d5727r8c7b8f5cc6bc53d8251307.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_025",
+    "source_index": 25,
+    "name": "晚安表情_025",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/gb7TD0Rd/1aecb890cp69598496d4bebd4b593191.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_026",
+    "source_index": 26,
+    "name": "晚安表情_026",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/xZ94dvp/1bbc7fec6s0f89be4d0b8ed07125a19a.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_027",
+    "source_index": 27,
+    "name": "亲亲表情_027",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/tM4yNZdS/1d43cf045gd1b6caa1ac040ec213a57c.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_028",
+    "source_index": 28,
+    "name": "亲亲表情_028",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/wrpNbbHk/1f1fd6919ib201f3f592ab8b0ce1d27d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_029",
+    "source_index": 29,
+    "name": "日常表情_029",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/rGj30qHR/21faf0b60if1ba4e8d5993e4e57364a8.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_030",
+    "source_index": 30,
+    "name": "开心表情_030",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/vCfp4swG/2286c29b0qf59e260696375d93e64af8.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_031",
+    "source_index": 31,
+    "name": "疑惑表情_031",
+    "category": "疑惑",
+    "labels": [
+      "疑惑",
+      "问号",
+      "什么意思",
+      "不懂",
+      "嗯？"
+    ],
+    "imageUrl": "https://i.ibb.co/DH8hL0gk/24a5e7520qc5db8d8abcb091797fa040.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_032",
+    "source_index": 32,
+    "name": "撒娇表情_032",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/0jBPCW3q/24bd9bf89vd24b2b72517b0b3fe4c88e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_033",
+    "source_index": 33,
+    "name": "撒娇表情_033",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/PzMZczYX/27052e5a5mcb35dd44ebbd20edea8f70.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_034",
+    "source_index": 34,
+    "name": "夸夸表情_034",
+    "category": "夸夸",
+    "labels": [
+      "夸夸",
+      "真棒",
+      "可爱",
+      "厉害",
+      "宝宝"
+    ],
+    "imageUrl": "https://i.ibb.co/N6kbhsps/28715cecer942a0d038897e19f400b41.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_035",
+    "source_index": 35,
+    "name": "亲亲表情_035",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/cKvLhHNT/29423f097k170aa7d8816059ddee633b.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_036",
+    "source_index": 36,
+    "name": "抱抱表情_036",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/LDt7cvxh/2be65a6d4hf452e6eaec066e52cf9424.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_037",
+    "source_index": 37,
+    "name": "我不理你了",
+    "category": "炸毛",
+    "labels": [
+      "生气",
+      "炸毛",
+      "不理你",
+      "哼",
+      "你有空理我吗",
+      "气鼓鼓"
+    ],
+    "imageUrl": "https://i.ibb.co/jPhJBT7L/2ccf0185bqdb4c441603c73014106097.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_038",
+    "source_index": 38,
+    "name": "抱抱",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "安慰",
+      "抱我",
+      "想靠近你",
+      "靠近"
+    ],
+    "imageUrl": "https://i.ibb.co/vvRxTqR9/2d87df96dq378baef4d8d2214de3b460.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_039",
+    "source_index": 39,
+    "name": "无语表情_039",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/PvtJPcrQ/2df3a7426q62a9fdbaeed3cd0e185d8e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_040",
+    "source_index": 40,
+    "name": "震惊表情_040",
+    "category": "震惊",
+    "labels": [
+      "震惊",
+      "啊",
+      "问号",
+      "惊讶",
+      "什么"
+    ],
+    "imageUrl": "https://i.ibb.co/QFczrvRq/2e92a476dvd0da598cd27a3387fe5a13.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_041",
+    "source_index": 41,
+    "name": "安慰表情_041",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/ycR76j5V/2e93476dat2029d6c40d51eba67b40d2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_042",
+    "source_index": 42,
+    "name": "安慰表情_042",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/pvScpZVf/2ee6c0e5ajfab46371d95561a499bf8a.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_043",
+    "source_index": 43,
+    "name": "撒娇表情_043",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/TNZb5vy/2f2f83143u7b05a0c1a0835cf26f73df.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_044",
+    "source_index": 44,
+    "name": "撒娇表情_044",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/SwzfqRty/304309b44ndd69a44ba0f4ccc01324ec.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_045",
+    "source_index": 45,
+    "name": "哼哼表情_045",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "嘿嘿",
+      "得意",
+      "逗你",
+      "小坏蛋"
+    ],
+    "imageUrl": "https://i.ibb.co/dwCWvzRK/307439511t36a3143d61541acbb1c9f5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_046",
+    "source_index": 46,
+    "name": "酷酷哼哼",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "得意",
+      "开心",
+      "逗你",
+      "小坏蛋",
+      "嘿嘿"
+    ],
+    "imageUrl": "https://i.ibb.co/hJgGCtBH/317ce2606m442009e994ac0c6c016b68.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_047",
+    "source_index": 47,
+    "name": "搞怪表情_047",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/tThmVPkF/365a553c0u2cccc3ec17a0526e28f0ca.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_048",
+    "source_index": 48,
+    "name": "不理你了",
+    "category": "炸毛",
+    "labels": [
+      "生气",
+      "炸毛",
+      "不理你",
+      "哼",
+      "你有空理我吗",
+      "气鼓鼓"
+    ],
+    "imageUrl": "https://i.ibb.co/xKVWk9w0/3819f9dd0sdac780e437707526b772e1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_049",
+    "source_index": 49,
+    "name": "贴贴表情_049",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/ZRTQvGQg/38862a68dp367b6bd8102a0e7cf55356.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_050",
+    "source_index": 50,
+    "name": "害羞表情_050",
+    "category": "害羞",
+    "labels": [
+      "害羞",
+      "脸红",
+      "羞羞",
+      "不好意思",
+      "心动"
+    ],
+    "imageUrl": "https://i.ibb.co/5xWyJ7jQ/3a1049663sf73fb09f8ba5326b5dd4d7.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_051",
+    "source_index": 51,
+    "name": "日常表情_051",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/jkJ7Vz57/3a98b3de8ne518a68c509f13a043d51c.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_052",
+    "source_index": 52,
+    "name": "哼哼表情_052",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "嘿嘿",
+      "得意",
+      "逗你",
+      "小坏蛋"
+    ],
+    "imageUrl": "https://i.ibb.co/0y2XGcxC/3b3f9d902pfc06b4f54cffb78b533fc0.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_053",
+    "source_index": 53,
+    "name": "安慰表情_053",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/zz8cWbn/3b9824878sfbcf0cca4b0636cc2fc476.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_054",
+    "source_index": 54,
+    "name": "我要亲嘴",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "喜欢你",
+      "老公亲亲",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/4R3T1Jjq/3d095dfaco77fe2907ab0611070bcbea.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_055",
+    "source_index": 55,
+    "name": "亲亲表情_055",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/PZYwK55f/3d79f062cn46b9fc107d0bba3fe608a3.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_056",
+    "source_index": 56,
+    "name": "无语表情_056",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/2Ycdv8Cy/3e0d02bf9r983ba621e367c176405090.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_057",
+    "source_index": 57,
+    "name": "想你表情_057",
+    "category": "想你",
+    "labels": [
+      "想你",
+      "思念",
+      "好想你",
+      "等你",
+      "黏人"
+    ],
+    "imageUrl": "https://i.ibb.co/fbNGmJh/3e1bac592l33caffb51af4df80c2d66f.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_058",
+    "source_index": 58,
+    "name": "哼哼表情_058",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "嘿嘿",
+      "得意",
+      "逗你",
+      "小坏蛋"
+    ],
+    "imageUrl": "https://i.ibb.co/rK7h0GM5/3e499fa09v2d0f7c94e05c7c2aee8c3e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_059",
+    "source_index": 59,
+    "name": "搞怪表情_059",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/9KFNwmz/3e99165b8p4466726184c7a2c879b88e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_060",
+    "source_index": 60,
+    "name": "无语表情_060",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/6kzLhzT/3f88b59c7s0d3067f121698750ecf0ca.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_061",
+    "source_index": 61,
+    "name": "晚安表情_061",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/v4L85qBK/405b316f5mcc70b50692c260342106d4.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_062",
+    "source_index": 62,
+    "name": "安慰表情_062",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/qF3dkFMQ/40ca647c2i278c11bb8c3a84871373c5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_063",
+    "source_index": 63,
+    "name": "想亲亲的人",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "喜欢你",
+      "老公亲亲",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/0pdxJVVz/4126ff61fj804ba9b77a868f0001e352.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_064",
+    "source_index": 64,
+    "name": "委屈表情_064",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/f6YDkPV/421b282eal29c302e2a057c97f962648.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_065",
+    "source_index": 65,
+    "name": "道歉表情_065",
+    "category": "道歉",
+    "labels": [
+      "道歉",
+      "对不起",
+      "认错",
+      "原谅我",
+      "委屈"
+    ],
+    "imageUrl": "https://i.ibb.co/vvgNfs36/426bb5363t95deb20f50cda9469dd202.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_066",
+    "source_index": 66,
+    "name": "撒娇表情_066",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/KpKj018T/43ca3c2fdm86a89dfe279f43caaaa4b5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_067",
+    "source_index": 67,
+    "name": "委屈表情_067",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/6dtJDbm/444a00e67mb6213c7a6119a9daae4901.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_068",
+    "source_index": 68,
+    "name": "无语表情_068",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/7Jndhhm8/453909202gd07bcc6be918f5e81dd4b1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_069",
+    "source_index": 69,
+    "name": "撒娇表情_069",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/4nmBXFyT/463a7c08fj4d458e727820c1512c3ac5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_070",
+    "source_index": 70,
+    "name": "贴贴表情_070",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/GvKP8NZ6/4669f1da3i18222423953646393c29dd.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_071",
+    "source_index": 71,
+    "name": "委屈表情_071",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/9mwDhWkm/46bb0bb88kcdfeb34bb36d1b50d32b9f.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_072",
+    "source_index": 72,
+    "name": "撒娇表情_072",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/N6QhfCHF/47ca1ba7bq8fd52cbf7161e39a06749d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_073",
+    "source_index": 73,
+    "name": "抱抱我",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "安慰",
+      "抱我",
+      "想靠近你",
+      "靠近"
+    ],
+    "imageUrl": "https://i.ibb.co/xSkKJF68/4822144a4hac9c6190180fc573b13c76.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_074",
+    "source_index": 74,
+    "name": "亲亲表情_074",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/5WpWjPwk/4823209e2k239783c43a6703c916ae8a.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_075",
+    "source_index": 75,
+    "name": "抱抱表情_075",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/Hp7cHwSR/48de0a907r83cd6ddc29f8ec7c729871.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_076",
+    "source_index": 76,
+    "name": "爱我需要我",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "需要你",
+      "只要你",
+      "老公老公",
+      "要哄"
+    ],
+    "imageUrl": "https://i.ibb.co/vCrc5HSm/4bea22843t1854c2cf2e00f6680b512c.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_077",
+    "source_index": 77,
+    "name": "安慰表情_077",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/3mBRmfnc/4d43383c4rd0191c4afc6e932b493812.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_078",
+    "source_index": 78,
+    "name": "开心表情_078",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/1tMdjtLt/4e6e9ab24v73090eccf9efbe601efcb5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_079",
+    "source_index": 79,
+    "name": "抱抱表情_079",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/KcJN9xCq/4ec79db08s273ff6a827ace173f8ca32.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_080",
+    "source_index": 80,
+    "name": "感谢表情_080",
+    "category": "感谢",
+    "labels": [
+      "谢谢",
+      "感谢",
+      "爱你",
+      "收到",
+      "好耶"
+    ],
+    "imageUrl": "https://i.ibb.co/7xZsQwX4/4ee7b2115mf4617a8a0067ee7c522dd5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_081",
+    "source_index": 81,
+    "name": "贴贴表情_081",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/ynbvQFF2/505fc7954pf7677120db9b413d9ef107.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_082",
+    "source_index": 82,
+    "name": "晚安小猫",
+    "category": "晚安",
+    "labels": [
+      "困困",
+      "晚安",
+      "睡觉",
+      "陪睡",
+      "盖被子",
+      "安安"
+    ],
+    "imageUrl": "https://i.ibb.co/39g705Qs/519807649j9f08725cb38f0ba27555cf.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_083",
+    "source_index": 83,
+    "name": "告白表情_083",
+    "category": "告白",
+    "labels": [
+      "告白",
+      "爱你",
+      "老婆",
+      "宝宝",
+      "浪漫"
+    ],
+    "imageUrl": "https://i.ibb.co/Hf1mJgyv/51baff543keb3dead548e130493d3523.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_084",
+    "source_index": 84,
+    "name": "开心表情_084",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/7JgvRCKg/51e8e12bdt4b3d1ee7b5186b8a825cc1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_085",
+    "source_index": 85,
+    "name": "害羞表情_085",
+    "category": "害羞",
+    "labels": [
+      "害羞",
+      "脸红",
+      "羞羞",
+      "不好意思",
+      "心动"
+    ],
+    "imageUrl": "https://i.ibb.co/BV5SKn15/54525e411mb05a6136660cd063a00e25.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_086",
+    "source_index": 86,
+    "name": "日常表情_086",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/9m24gbL8/55a9290b7vdc903afb8ab5d596509810.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_087",
+    "source_index": 87,
+    "name": "搞怪表情_087",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/6JnspNHM/561dc19eep7ab0b5f4069dfae273610a.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_088",
+    "source_index": 88,
+    "name": "贴贴表情_088",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/SX2D4Qvf/5620f89c5ka1b2b8d6e6eb524c1d323d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_089",
+    "source_index": 89,
+    "name": "我不会哭的",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "冷落",
+      "哄我",
+      "哭哭"
+    ],
+    "imageUrl": "https://i.ibb.co/vxxbvfW3/5a0a34867l633bbadb06723dd674cb77.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_090",
+    "source_index": 90,
+    "name": "亲亲表情_090",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/v6dPtBr3/5a9a5ed33ke2932e048db4a37133d396.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_091",
+    "source_index": 91,
+    "name": "撒娇表情_091",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/S7n9vngq/5e09977f7h12f022d0e0b8b43a41d728.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_092",
+    "source_index": 92,
+    "name": "委屈表情_092",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/j9MbZ1TX/5e3db6e48me4b0ccd25632fe482edce7.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_093",
+    "source_index": 93,
+    "name": "抱抱表情_093",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/MyTYWDDf/5e754272cm47f6352f68de2e5a6698e3.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_094",
+    "source_index": 94,
+    "name": "晚安表情_094",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/BVWMHvr5/604a0b7a7l49ec1e6ca41d9c57042fc8.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_095",
+    "source_index": 95,
+    "name": "开心表情_095",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/HpryNSqs/613f57aefn5294213c3369cc2e2d9b36.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_096",
+    "source_index": 96,
+    "name": "想你表情_096",
+    "category": "想你",
+    "labels": [
+      "想你",
+      "思念",
+      "好想你",
+      "等你",
+      "黏人"
+    ],
+    "imageUrl": "https://i.ibb.co/d0G8sCL3/625681f00ja87d5c470b861182e6bbca.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_097",
+    "source_index": 97,
+    "name": "晚安表情_097",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/d0xW2RD2/63499cd21s2485eba15e4216f2d168a0.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_098",
+    "source_index": 98,
+    "name": "喜欢表情_098",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/394pxgNY/6391bed19gc88cebfd2e2e3559328526.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_099",
+    "source_index": 99,
+    "name": "晚安表情_099",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/xKDtL01r/643a3cfb1ned9173f67b70d8ef46e82d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_100",
+    "source_index": 100,
+    "name": "吃醋表情_100",
+    "category": "吃醋",
+    "labels": [
+      "吃醋",
+      "酸酸",
+      "占有欲",
+      "别人",
+      "不许看别人"
+    ],
+    "imageUrl": "https://i.ibb.co/2Y0FbJrm/6469aaf2fg9584d27219c689ee736d92.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_101",
+    "source_index": 101,
+    "name": "震惊表情_101",
+    "category": "震惊",
+    "labels": [
+      "震惊",
+      "啊",
+      "问号",
+      "惊讶",
+      "什么"
+    ],
+    "imageUrl": "https://i.ibb.co/fgWQZMR/679213517t3a394f22400cabc7669020.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_102",
+    "source_index": 102,
+    "name": "占有欲犯了",
+    "category": "吃醋",
+    "labels": [
+      "吃醋",
+      "酸酸",
+      "占有欲",
+      "不许看别人",
+      "我讨厌你",
+      "别人"
+    ],
+    "imageUrl": "https://i.ibb.co/kVh4fLDC/682be18ccl834f08805fc7393348c1b4.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_103",
+    "source_index": 103,
+    "name": "无语表情_103",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/JSzCKDv/69b767825t84e72a2ca1988405052529.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_104",
+    "source_index": 104,
+    "name": "告白表情_104",
+    "category": "告白",
+    "labels": [
+      "告白",
+      "爱你",
+      "老婆",
+      "宝宝",
+      "浪漫"
+    ],
+    "imageUrl": "https://i.ibb.co/YJsK9fp/69c1eb5c9q53a55027366dafb339ad4e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_105",
+    "source_index": 105,
+    "name": "喜欢表情_105",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/3mgbjxyx/6ab659348rd7d4860f0506ffaffbc429.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_106",
+    "source_index": 106,
+    "name": "日常表情_106",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/Z1cDfVq4/6b039323ehcef69f9e57939eff78d0cf.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_107",
+    "source_index": 107,
+    "name": "亲亲表情_107",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/twgwMGHg/6cfec8130k10ea83dbaf7c8dd9f3703b.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_108",
+    "source_index": 108,
+    "name": "害羞表情_108",
+    "category": "害羞",
+    "labels": [
+      "害羞",
+      "脸红",
+      "羞羞",
+      "不好意思",
+      "心动"
+    ],
+    "imageUrl": "https://i.ibb.co/xSBRVqVg/6e9106037gf64a7a711c043bd856fdf2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_109",
+    "source_index": 109,
+    "name": "睡了",
+    "category": "晚安",
+    "labels": [
+      "困困",
+      "晚安",
+      "睡觉",
+      "陪睡",
+      "盖被子",
+      "安安"
+    ],
+    "imageUrl": "https://i.ibb.co/RdgcH7w/6eefe147dq0aeb98af6622f8cf6a1de5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_110",
+    "source_index": 110,
+    "name": "撒娇表情_110",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/p6H1kWm8/6f773bfbfhf0fe87aabc87f862efa33e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_111",
+    "source_index": 111,
+    "name": "抱抱表情_111",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/zh0cVMKQ/6f8f0fdeaid58bdd7b05a29fed5a237a.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_112",
+    "source_index": 112,
+    "name": "委屈表情_112",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/xK3S4mXX/71f3a1558p89923684cd8b533cffc6a6.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_113",
+    "source_index": 113,
+    "name": "搞怪表情_113",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/rRrk9vzX/722d16149p13bab6374b2a4e8b041721.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_114",
+    "source_index": 114,
+    "name": "震惊表情_114",
+    "category": "震惊",
+    "labels": [
+      "震惊",
+      "啊",
+      "问号",
+      "惊讶",
+      "什么"
+    ],
+    "imageUrl": "https://i.ibb.co/d456PFv9/735b21067i84b0d8caab9313e3b90af2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_115",
+    "source_index": 115,
+    "name": "哼哼表情_115",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "嘿嘿",
+      "得意",
+      "逗你",
+      "小坏蛋"
+    ],
+    "imageUrl": "https://i.ibb.co/PnFhQ8Z/7540c924ak748f7faafbe13814d99d85.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_116",
+    "source_index": 116,
+    "name": "日常表情_116",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/LXVrZ7kk/75b16bec6hfbf610cd6792fe0a2d604a.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_117",
+    "source_index": 117,
+    "name": "无语表情_117",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/Nnpf0gtT/76698c50cpe34f6daab98a5ebed23401.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_118",
+    "source_index": 118,
+    "name": "晚安表情_118",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/mrKhy4xQ/782806828t8b63bfc99269ed8a639ce1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_119",
+    "source_index": 119,
+    "name": "zzz盖被子",
+    "category": "晚安",
+    "labels": [
+      "困困",
+      "晚安",
+      "睡觉",
+      "陪睡",
+      "盖被子",
+      "安安"
+    ],
+    "imageUrl": "https://i.ibb.co/B2WS3bhz/7861a0f15pf46ea3f88672e5c82aa006.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_120",
+    "source_index": 120,
+    "name": "撒娇表情_120",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/C5kwQp3H/789eff581l4fc689037ab4684a5673b1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_121",
+    "source_index": 121,
+    "name": "喜欢表情_121",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/35MYgr8W/78a88fd88i9effddb205a57951117c1b.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_122",
+    "source_index": 122,
+    "name": "无语表情_122",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/qMmXKDJs/7a71c319dp5c4fe7e9fbfa0f3b9a5b76.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_123",
+    "source_index": 123,
+    "name": "无语表情_123",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/KzNbgLFY/7b53333dct3e7e6812c11ddc98df1ea4.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_124",
+    "source_index": 124,
+    "name": "震惊表情_124",
+    "category": "震惊",
+    "labels": [
+      "震惊",
+      "啊",
+      "问号",
+      "惊讶",
+      "什么"
+    ],
+    "imageUrl": "https://i.ibb.co/HLjZ4Lg8/7b76ea9f3s1ece57d3dc11c9a16007d2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_125",
+    "source_index": 125,
+    "name": "冲冲冲",
+    "category": "加油",
+    "labels": [
+      "哼哼",
+      "得意",
+      "开心",
+      "逗你",
+      "小坏蛋",
+      "加油",
+      "冲冲冲",
+      "鼓励",
+      "努力",
+      "打气"
+    ],
+    "imageUrl": "https://i.ibb.co/KHbS69Q/7ca0e7cf0t67bdff1b595fb7008a5250.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_126",
+    "source_index": 126,
+    "name": "想你表情_126",
+    "category": "想你",
+    "labels": [
+      "想你",
+      "思念",
+      "好想你",
+      "等你",
+      "黏人"
+    ],
+    "imageUrl": "https://i.ibb.co/R4PnKj1N/7ca3285f4u95f962b6cd50d8ec88a401.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_127",
+    "source_index": 127,
+    "name": "撒娇表情_127",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/gb9gj7pS/7e26d1221ieb13b89f4b7e252be0fd30.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_128",
+    "source_index": 128,
+    "name": "撒娇表情_128",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/qFk6MJ9z/821fa055bs9b6c39d46259d9f59c7e2a.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_129",
+    "source_index": 129,
+    "name": "TT委屈",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "冷落",
+      "哄我",
+      "哭哭"
+    ],
+    "imageUrl": "https://i.ibb.co/998SqPs4/834298201q185e91b21148d6fc058589.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_130",
+    "source_index": 130,
+    "name": "喜欢表情_130",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/TxJGxL42/83e1462e1p5cf50e1ec8a34b987c8677.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_131",
+    "source_index": 131,
+    "name": "喜欢表情_131",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/ZRqF5jyY/8840f6eceg88cdba1fbc0452412257ae.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_132",
+    "source_index": 132,
+    "name": "委屈表情_132",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/4wfgvRMb/889917425p1d1389401516f4695e46ca.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_133",
+    "source_index": 133,
+    "name": "日常表情_133",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/BWYRh2v/8bb55307ag4fb9b7e26ffe48f3cdbdeb.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_134",
+    "source_index": 134,
+    "name": "疲惫表情_134",
+    "category": "疲惫",
+    "labels": [
+      "累了",
+      "没电",
+      "疲惫",
+      "躺平",
+      "休息"
+    ],
+    "imageUrl": "https://i.ibb.co/xSM6BrqC/8c2517250k83877542c538593e487138.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_135",
+    "source_index": 135,
+    "name": "亲亲表情_135",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/wrZmLGwB/8e384e02cq3e4f53db4e6d2c18c740fb.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_136",
+    "source_index": 136,
+    "name": "晚安表情_136",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/gLch2FQs/8e577074ft68c28dfe318cf455ae2415.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_137",
+    "source_index": 137,
+    "name": "委屈表情_137",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/hxW2KgBN/8f8648bf4hda303d061bdf337d710542.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_138",
+    "source_index": 138,
+    "name": "崩溃表情_138",
+    "category": "崩溃",
+    "labels": [
+      "崩溃",
+      "大哭",
+      "受不了",
+      "累死",
+      "破防"
+    ],
+    "imageUrl": "https://i.ibb.co/gZxLQCjj/8f872f826u2d4c376aba137df573a6bc.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_139",
+    "source_index": 139,
+    "name": "喜欢表情_139",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/fdfjgb23/906e81a79p940937905cb24e1b8310f7.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_140",
+    "source_index": 140,
+    "name": "晚安表情_140",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/jjFkY95/90daa6697u4064cd891414d39fa847e6.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_141",
+    "source_index": 141,
+    "name": "崩溃表情_141",
+    "category": "崩溃",
+    "labels": [
+      "崩溃",
+      "大哭",
+      "受不了",
+      "累死",
+      "破防"
+    ],
+    "imageUrl": "https://i.ibb.co/zVVtK9gf/9143ce5b8oc0f31f1d8c269176abac00.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_142",
+    "source_index": 142,
+    "name": "炸毛表情_142",
+    "category": "炸毛",
+    "labels": [
+      "炸毛",
+      "生气",
+      "不理你",
+      "哼",
+      "气鼓鼓"
+    ],
+    "imageUrl": "https://i.ibb.co/BVnm0Hc7/92b7b7510k7dc9622332f0f5743c6f9b.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_143",
+    "source_index": 143,
+    "name": "安慰表情_143",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/QFgctGf1/92bee3eb3gf06aab5c854db118f7c935.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_144",
+    "source_index": 144,
+    "name": "撒娇表情_144",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/jvS5H39X/9560b3b51ie197e76cc418fb803a0634.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_145",
+    "source_index": 145,
+    "name": "求回复表情_145",
+    "category": "求回复",
+    "labels": [
+      "回我",
+      "理我",
+      "等回复",
+      "消息",
+      "别不理我"
+    ],
+    "imageUrl": "https://i.ibb.co/gbV8Xq0z/9566380d6sa4d3e151aba8c530ed98be.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_146",
+    "source_index": 146,
+    "name": "喜欢表情_146",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/G3py7KTs/965d10171o764fa4ae81e7957ac13371.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_147",
+    "source_index": 147,
+    "name": "喜欢表情_147",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/8g0HVHNS/97bd11c1dkdada6b000a1ff6a9af79e7.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_148",
+    "source_index": 148,
+    "name": "开心表情_148",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/HDm2QLjy/984fbb5d7md68ddd56d330bfcc08530e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_149",
+    "source_index": 149,
+    "name": "无语表情_149",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/8gpgRVVQ/9878769c9u163a7d2eb86354da070326.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_150",
+    "source_index": 150,
+    "name": "震惊表情_150",
+    "category": "震惊",
+    "labels": [
+      "震惊",
+      "啊",
+      "问号",
+      "惊讶",
+      "什么"
+    ],
+    "imageUrl": "https://i.ibb.co/zVhqLJPm/9adfaa5e1qee256bbabc73a4818b6e1c.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_151",
+    "source_index": 151,
+    "name": "安慰表情_151",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/ymRDHX5t/9c0c3b54creb8ab77af9240b5d3d28e7.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_152",
+    "source_index": 152,
+    "name": "你有空理我不",
+    "category": "求回复",
+    "labels": [
+      "生气",
+      "炸毛",
+      "不理你",
+      "哼",
+      "你有空理我吗",
+      "回我",
+      "理我",
+      "等回复",
+      "消息",
+      "别不理我"
+    ],
+    "imageUrl": "https://i.ibb.co/vxtpTfMn/9d1a68abcjc3c5b05c6858f0c81020df.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_153",
+    "source_index": 153,
+    "name": "撒娇表情_153",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/Q7gvmB6G/9d8d24ea0h775296bf2622fd7db90d4b.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_154",
+    "source_index": 154,
+    "name": "喜欢表情_154",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/RkWdWB8g/9d9d07890tee666508db43e30c561586.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_155",
+    "source_index": 155,
+    "name": "开心表情_155",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/qwdHPR1/9f321ee19u920766484f817bc263753e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_156",
+    "source_index": 156,
+    "name": "得意坏笑",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "得意",
+      "开心",
+      "逗你",
+      "小坏蛋",
+      "嘿嘿"
+    ],
+    "imageUrl": "https://i.ibb.co/dsSc0jN5/9fd613dd2t81d21b05c13f8ca92adbc6.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_157",
+    "source_index": 157,
+    "name": "喜欢表情_157",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/bg2gLh4n/a07a2fe75v81022a3b4f238ded118693.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_158",
+    "source_index": 158,
+    "name": "想你表情_158",
+    "category": "想你",
+    "labels": [
+      "想你",
+      "思念",
+      "好想你",
+      "等你",
+      "黏人"
+    ],
+    "imageUrl": "https://i.ibb.co/KpgQKbnJ/a0823b16eld8a99c4b6013550a5360f8.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_159",
+    "source_index": 159,
+    "name": "委屈表情_159",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/WWLjWF33/a0f905ba4me1faa55e7a7e4f7fb8daaf.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_160",
+    "source_index": 160,
+    "name": "无语表情_160",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/mFXLVKmf/a1211937av4a6a5efb762361addb0508.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_161",
+    "source_index": 161,
+    "name": "贴贴表情_161",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/9HrbPyN8/a16ffcd70od9812094e63e801b9091b9.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_162",
+    "source_index": 162,
+    "name": "想你表情_162",
+    "category": "想你",
+    "labels": [
+      "想你",
+      "思念",
+      "好想你",
+      "等你",
+      "黏人"
+    ],
+    "imageUrl": "https://i.ibb.co/yBNwnncs/a17f2a6f2rdfe30a5e0c9578ebbbef4d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_163",
+    "source_index": 163,
+    "name": "无语表情_163",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/Gf3QYwHY/a223bddf8ucbbdad3f14fd830d51cfe0.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_164",
+    "source_index": 164,
+    "name": "喜欢表情_164",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/PvLR6Kps/a65aa068as5f892a20655910689bde02.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_165",
+    "source_index": 165,
+    "name": "夸夸表情_165",
+    "category": "夸夸",
+    "labels": [
+      "夸夸",
+      "真棒",
+      "可爱",
+      "厉害",
+      "宝宝"
+    ],
+    "imageUrl": "https://i.ibb.co/0pGVKpmk/a6decd17cv6b0bccbed18c043f5c8c15.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_166",
+    "source_index": 166,
+    "name": "晚安表情_166",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/sdSKB7YG/a89cba90bg9750908c2058b9199a4512.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_167",
+    "source_index": 167,
+    "name": "抱抱表情_167",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/8g7cRb6y/a90615c3cja6f97cc85b69bb5ee01cb8.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_168",
+    "source_index": 168,
+    "name": "喜欢表情_168",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/pB59P1ht/a9f0f1f8cp4f6874fd892d17c6929adf.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_169",
+    "source_index": 169,
+    "name": "委屈表情_169",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/JwL85cKx/aa430b749kef832b6152687e837e3174.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_170",
+    "source_index": 170,
+    "name": "无语表情_170",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/nqxp1rZW/acc456d7bg0719f956023802a06478f1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_171",
+    "source_index": 171,
+    "name": "搞怪表情_171",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/1tKS95VG/ae6d18853h2514481cf5f08f68169189.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_172",
+    "source_index": 172,
+    "name": "日常表情_172",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/bMjVzm9Q/aea7fdb8fpe04b1dfa6238b5107a303e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_173",
+    "source_index": 173,
+    "name": "开心表情_173",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/bRDK6hqp/af14b721cr9154eb1aebb336206c60bd.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_174",
+    "source_index": 174,
+    "name": "晚安表情_174",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/Vc8wBQHn/af3adc478i9433ee5d61ad69f59c211f.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_175",
+    "source_index": 175,
+    "name": "无语表情_175",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/wrgLXRPs/b503697bcr50544a2c3093cc216ca5d1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_176",
+    "source_index": 176,
+    "name": "搞怪表情_176",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/pjMMxwKK/b5520a42au38919ca2f5305619b0b342.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_177",
+    "source_index": 177,
+    "name": "委屈表情_177",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/k7Jk35x/b59c91859rd89659f8671e55cb1f5ed1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_178",
+    "source_index": 178,
+    "name": "快说你需要我",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "需要你",
+      "只要你",
+      "老公老公",
+      "要哄"
+    ],
+    "imageUrl": "https://i.ibb.co/Swk4WtG6/b64ee4366k11bca3398fe3146cbd7d66.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_179",
+    "source_index": 179,
+    "name": "搞怪表情_179",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/CxQjv4M/b6bfd0155u617dcf5821429e4a31f077.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_180",
+    "source_index": 180,
+    "name": "好想一直抱",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "安慰",
+      "抱我",
+      "想靠近你",
+      "靠近"
+    ],
+    "imageUrl": "https://i.ibb.co/fYwYKJnb/b9daaba47i4e192349f5aabec045cb83.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_181",
+    "source_index": 181,
+    "name": "撒娇表情_181",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/kgxmLMx1/ba951612dvfaba5be6695915ff457848.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_182",
+    "source_index": 182,
+    "name": "我讨厌你",
+    "category": "吃醋",
+    "labels": [
+      "吃醋",
+      "酸酸",
+      "占有欲",
+      "不许看别人",
+      "我讨厌你",
+      "别人"
+    ],
+    "imageUrl": "https://i.ibb.co/dFn9XvH/bac6b1465v05de678740c9bcdfdc2585.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_183",
+    "source_index": 183,
+    "name": "日常表情_183",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/hJBH0VLZ/bb00e273bk6cda686ade272ceec3c86e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_184",
+    "source_index": 184,
+    "name": "无语表情_184",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/pvQLp3ft/bb095079ciabb16fa14e7a595a7b2fa8.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_185",
+    "source_index": 185,
+    "name": "委屈表情_185",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/230FS2VN/bbcd78eb5ob81a6b7377a2d2c96ebe63.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_186",
+    "source_index": 186,
+    "name": "撒娇表情_186",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/ycvBPKYR/bddaf854fjc72809bb93d0e7ea583025.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_187",
+    "source_index": 187,
+    "name": "委屈表情_187",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/8Lwhv8XT/be0662898gd8000677b538a18bbf5f87.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_188",
+    "source_index": 188,
+    "name": "贴贴表情_188",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/yJbHkjk/be2f7e354i64034f5b8d506d38c68454.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_189",
+    "source_index": 189,
+    "name": "贴贴表情_189",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/VPQnt5c/be4590a25j563feff9b4f8082bb5d4d2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_190",
+    "source_index": 190,
+    "name": "撒娇表情_190",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/sv4kszy7/be9c1f7f5j55efa40a60a676e39f15bb.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_191",
+    "source_index": 191,
+    "name": "委屈表情_191",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/B2XmsnHN/c07ebfab6pb4ac5bbb7a32154c80f95d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_192",
+    "source_index": 192,
+    "name": "疑惑表情_192",
+    "category": "疑惑",
+    "labels": [
+      "疑惑",
+      "问号",
+      "什么意思",
+      "不懂",
+      "嗯？"
+    ],
+    "imageUrl": "https://i.ibb.co/3mcKGPj1/c4945c00esb06dc4d7f447a3d5eb8595.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_193",
+    "source_index": 193,
+    "name": "委屈表情_193",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/qMX07KqN/c5b3a00c7v46b6567a8a623b26dda886.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_194",
+    "source_index": 194,
+    "name": "告白表情_194",
+    "category": "告白",
+    "labels": [
+      "告白",
+      "爱你",
+      "老婆",
+      "宝宝",
+      "浪漫"
+    ],
+    "imageUrl": "https://i.ibb.co/kgp1vVB8/c6f407fe0i834ecd6a71578acc986556.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_195",
+    "source_index": 195,
+    "name": "无语表情_195",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/23j3YfBD/c851172eftb49c6fcc28711981fd9e22.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_196",
+    "source_index": 196,
+    "name": "亲亲表情_196",
+    "category": "亲亲",
+    "labels": [
+      "030",
+      "亲亲",
+      "啵啵",
+      "亲我",
+      "mua"
+    ],
+    "imageUrl": "https://i.ibb.co/kVS68vFr/c8d351027lfc2a429f83b2ee206a057f.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_197",
+    "source_index": 197,
+    "name": "喜欢表情_197",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/8Dpdyy4c/c911a77eft2101062b675dd6f8b9ffc9.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_198",
+    "source_index": 198,
+    "name": "撒娇表情_198",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/nq2dv5Dz/c975f7a45i6416c70b0ea02076ca69f2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_199",
+    "source_index": 199,
+    "name": "委屈表情_199",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/chtHGdjZ/c97952a55g0e4ffe329864aa11f17442.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_200",
+    "source_index": 200,
+    "name": "喜欢表情_200",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/v7f4Pn6/cb7a9e576jd19cedaa14c3f43be7922d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_201",
+    "source_index": 201,
+    "name": "想你表情_201",
+    "category": "想你",
+    "labels": [
+      "想你",
+      "思念",
+      "好想你",
+      "等你",
+      "黏人"
+    ],
+    "imageUrl": "https://i.ibb.co/7t8hFv2t/cbb8c48eev0dcb00b079ce0bb3f4788b.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_202",
+    "source_index": 202,
+    "name": "想你表情_202",
+    "category": "想你",
+    "labels": [
+      "想你",
+      "思念",
+      "好想你",
+      "等你",
+      "黏人"
+    ],
+    "imageUrl": "https://i.ibb.co/vC43XGLW/cbc396d84u803a36cd6629d739ee36ca.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_203",
+    "source_index": 203,
+    "name": "喜欢表情_203",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/0VhWBRN3/cec4b6ec4vd080cb0051fd5a4ae82364.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_204",
+    "source_index": 204,
+    "name": "震惊表情_204",
+    "category": "震惊",
+    "labels": [
+      "震惊",
+      "啊",
+      "问号",
+      "惊讶",
+      "什么"
+    ],
+    "imageUrl": "https://i.ibb.co/5gpq726V/cf3e4a198kc18dd85b0a520822ced29f.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_205",
+    "source_index": 205,
+    "name": "搞怪表情_205",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/d4SxbJvb/cf45a8292i021f9fe3c7bff48e8904b5.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_206",
+    "source_index": 206,
+    "name": "想你表情_206",
+    "category": "想你",
+    "labels": [
+      "想你",
+      "思念",
+      "好想你",
+      "等你",
+      "黏人"
+    ],
+    "imageUrl": "https://i.ibb.co/s9y9dJDh/d1571bdd8r81ab0cca78fb4392890f03.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_207",
+    "source_index": 207,
+    "name": "撒娇表情_207",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/d4gHHdCx/d1d4686e1id141745c15f922570dfc8d.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_208",
+    "source_index": 208,
+    "name": "喜欢表情_208",
+    "category": "喜欢",
+    "labels": [
+      "喜欢你",
+      "爱心",
+      "心动",
+      "好喜欢",
+      "甜甜"
+    ],
+    "imageUrl": "https://i.ibb.co/TxcR8cQN/d48e8c0dalce1b67edcad6f89cf60b4e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_209",
+    "source_index": 209,
+    "name": "撒娇表情_209",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/W4btrSsR/d66131571pdebf8361aebec0de4c61d0.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_210",
+    "source_index": 210,
+    "name": "告白表情_210",
+    "category": "告白",
+    "labels": [
+      "告白",
+      "爱你",
+      "老婆",
+      "宝宝",
+      "浪漫"
+    ],
+    "imageUrl": "https://i.ibb.co/6cs2Kwtp/d700017e1u1465b2600718d8e8867927.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_211",
+    "source_index": 211,
+    "name": "无语表情_211",
+    "category": "无语",
+    "labels": [
+      "无语",
+      "沉默",
+      "呆住",
+      "不知道说啥",
+      "尴尬"
+    ],
+    "imageUrl": "https://i.ibb.co/N2hR2895/d7a536192u7b623a7fafc6cb6dfd74e1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_212",
+    "source_index": 212,
+    "name": "撒娇表情_212",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/9kV4Fhx9/da7364ca6u8f7808dc2461e1bca22c1e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_213",
+    "source_index": 213,
+    "name": "哼哼表情_213",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "嘿嘿",
+      "得意",
+      "逗你",
+      "小坏蛋"
+    ],
+    "imageUrl": "https://i.ibb.co/JW4JRn6n/dbc958fe5l0849f1ca99ddee07260f07.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_214",
+    "source_index": 214,
+    "name": "害羞表情_214",
+    "category": "害羞",
+    "labels": [
+      "害羞",
+      "脸红",
+      "羞羞",
+      "不好意思",
+      "心动"
+    ],
+    "imageUrl": "https://i.ibb.co/qYxnqcm3/dd681da94k51488ebf6444c37354c4d6.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_215",
+    "source_index": 215,
+    "name": "晚安表情_215",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/YTq7GFc7/dddff2ce7offf941e50551c11e7fd0ee.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_216",
+    "source_index": 216,
+    "name": "撒娇表情_216",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/Ld3jBqMv/dec7e9907r74cc217a6f65d4d55e1fe8.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_217",
+    "source_index": 217,
+    "name": "贴贴表情_217",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/5hTjrSKb/dfa68a15apf646353f0f5a385951db26.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_218",
+    "source_index": 218,
+    "name": "害羞表情_218",
+    "category": "害羞",
+    "labels": [
+      "害羞",
+      "脸红",
+      "羞羞",
+      "不好意思",
+      "心动"
+    ],
+    "imageUrl": "https://i.ibb.co/TBXwS6jr/e0ae1ecd1o588a2551d96ccb44b3d0aa.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_219",
+    "source_index": 219,
+    "name": "贴贴表情_219",
+    "category": "贴贴",
+    "labels": [
+      "贴贴",
+      "黏黏",
+      "靠近",
+      "一起",
+      "亲密"
+    ],
+    "imageUrl": "https://i.ibb.co/HD0DPfWj/e3d3eeaf3hb7775f1a9ffcb7c417b1a2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_220",
+    "source_index": 220,
+    "name": "安慰表情_220",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/rR5hGHQ8/e6879fda6vdc1d70acae177507f794b3.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_221",
+    "source_index": 221,
+    "name": "委屈表情_221",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/996VQDpY/e7e3f9b74qe06abd4c896e117550b460.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_222",
+    "source_index": 222,
+    "name": "撒娇表情_222",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/Vp5Jy2vx/e834772fbt1e427a6691b826af856bcc.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_223",
+    "source_index": 223,
+    "name": "酸酸我讨厌你",
+    "category": "吃醋",
+    "labels": [
+      "吃醋",
+      "酸酸",
+      "占有欲",
+      "不许看别人",
+      "我讨厌你",
+      "别人"
+    ],
+    "imageUrl": "https://i.ibb.co/0Rs4WkRY/e87891960jf8d2d706595dda07cbcb2f.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_224",
+    "source_index": 224,
+    "name": "告白表情_224",
+    "category": "告白",
+    "labels": [
+      "告白",
+      "爱你",
+      "老婆",
+      "宝宝",
+      "浪漫"
+    ],
+    "imageUrl": "https://i.ibb.co/nspk8xG1/ea13e9062u87c3c94fea8ec5501d2aee.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_225",
+    "source_index": 225,
+    "name": "日常表情_225",
+    "category": "日常",
+    "labels": [
+      "日常",
+      "吃饭",
+      "洗澡",
+      "学习",
+      "生活"
+    ],
+    "imageUrl": "https://i.ibb.co/xSrRpBmR/eb101712ai83ec52c7418240a1afd14c.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_226",
+    "source_index": 226,
+    "name": "晚安表情_226",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/prRnH5Hk/eb8120e48qc2e0f412246768673c75a3.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_227",
+    "source_index": 227,
+    "name": "搞怪表情_227",
+    "category": "搞怪",
+    "labels": [
+      "搞怪",
+      "抽象",
+      "玩梗",
+      "调皮",
+      "哈哈"
+    ],
+    "imageUrl": "https://i.ibb.co/wFp7WdHQ/ebedf9928k8122646facfb43f6e24aa4.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_228",
+    "source_index": 228,
+    "name": "撒娇表情_228",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/Z657XjwJ/ed10180dbp485462ea482955a85029d4.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_229",
+    "source_index": 229,
+    "name": "告白表情_229",
+    "category": "告白",
+    "labels": [
+      "告白",
+      "爱你",
+      "老婆",
+      "宝宝",
+      "浪漫"
+    ],
+    "imageUrl": "https://i.ibb.co/PvxvdTdn/eea1cf561u4478ea73c27c08af5cbbb4.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_230",
+    "source_index": 230,
+    "name": "委屈表情_230",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "哭哭",
+      "哄我"
+    ],
+    "imageUrl": "https://i.ibb.co/XfZYCc4H/efc44c80av6b48fc000c7c9b606f0dbb.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_231",
+    "source_index": 231,
+    "name": "晚安表情_231",
+    "category": "晚安",
+    "labels": [
+      "晚安",
+      "困困",
+      "睡觉",
+      "安安",
+      "陪睡"
+    ],
+    "imageUrl": "https://i.ibb.co/2wqgnYN/f0695c926qbbc8c85d6e9bcffc4daddf.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_232",
+    "source_index": 232,
+    "name": "撒娇表情_232",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/VYhGs7wv/f08e6835cq0ebbd17cd21e443b852d86.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_233",
+    "source_index": 233,
+    "name": "哼哼表情_233",
+    "category": "哼哼",
+    "labels": [
+      "哼哼",
+      "嘿嘿",
+      "得意",
+      "逗你",
+      "小坏蛋"
+    ],
+    "imageUrl": "https://i.ibb.co/nWSXnQ0/f0f4a2e1cm4524a47e1c01945b33f11e.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_234",
+    "source_index": 234,
+    "name": "炸毛表情_234",
+    "category": "炸毛",
+    "labels": [
+      "炸毛",
+      "生气",
+      "不理你",
+      "哼",
+      "气鼓鼓"
+    ],
+    "imageUrl": "https://i.ibb.co/twY6b9MM/f224c1e46oa7ae73f662a69418984183.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_235",
+    "source_index": 235,
+    "name": "撒娇表情_235",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/W4KHJJTf/f288d592aue001096b23042a4890998a.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_236",
+    "source_index": 236,
+    "name": "撒娇表情_236",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/PZRr1DZL/f7398579eqcd56da79d65e105807c3a1.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_237",
+    "source_index": 237,
+    "name": "别对我冷冰冰",
+    "category": "委屈",
+    "labels": [
+      "委屈",
+      "呜呜",
+      "难过",
+      "冷落",
+      "哄我",
+      "哭哭"
+    ],
+    "imageUrl": "https://i.ibb.co/n2phfd9/f8a5c6ba5s65adacca2e6fe1cd6c4eb2.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_238",
+    "source_index": 238,
+    "name": "撒娇表情_238",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/Rp7nh2Bm/fa563c352r61c1dc335a3b9be45b9e77.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_239",
+    "source_index": 239,
+    "name": "安慰表情_239",
+    "category": "安慰",
+    "labels": [
+      "安慰",
+      "摸摸头",
+      "抱一抱",
+      "心疼",
+      "乖乖"
+    ],
+    "imageUrl": "https://i.ibb.co/FbbNzccz/fb3898b72r7af4e1eb6a33e3cefbb5cb.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_240",
+    "source_index": 240,
+    "name": "抱抱表情_240",
+    "category": "抱抱",
+    "labels": [
+      "抱抱",
+      "贴贴",
+      "抱我",
+      "靠近",
+      "安慰"
+    ],
+    "imageUrl": "https://i.ibb.co/spCZynrJ/fb93577a5v7b80a030d330a69b102ded.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_241",
+    "source_index": 241,
+    "name": "开心表情_241",
+    "category": "开心",
+    "labels": [
+      "开心",
+      "好耶",
+      "嘿嘿",
+      "快乐",
+      "元气"
+    ],
+    "imageUrl": "https://i.ibb.co/DD7yB8pS/fd9d2c47fq177a4714bc76d3691d49c0.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  },
+  {
+    "id": "all_242",
+    "source_index": 242,
+    "name": "撒娇表情_242",
+    "category": "撒娇",
+    "labels": [
+      "撒娇",
+      "黏人",
+      "老公老公",
+      "要哄",
+      "需要你"
+    ],
+    "imageUrl": "https://i.ibb.co/CK3kGDcv/fea671c33n086d7c12b7a857242d0360.jpg",
+    "classificationVersion": "v1-visual-2026-12-03"
+  }
+]

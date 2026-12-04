@@ -21,12 +21,27 @@ h1{font-size:25px;margin:0 0 4px} .sub{font-size:13px;color:var(--muted);margin-
 .empty{text-align:center;color:var(--muted);padding:70px 20px} .toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(20px);background:#2f2933;color:white;padding:11px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:.22s;z-index:20;font-size:13px} .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 .randomModal{position:fixed;inset:0;background:rgba(27,22,30,.42);display:none;align-items:center;justify-content:center;padding:24px;z-index:30} .randomModal.show{display:flex} .randomBox{background:white;border-radius:26px;padding:16px;width:min(390px,100%);box-shadow:0 20px 60px rgba(0,0,0,.2)} .randomBox img{width:100%;border-radius:19px;aspect-ratio:1/1;object-fit:contain;background:#fafafa} .randomActions{display:flex;gap:9px;margin-top:12px} .randomActions button{flex:1} .foot{text-align:center;color:#aaa0aa;font-size:11px;margin-top:25px}
 @media(min-width:650px){.grid{grid-template-columns:repeat(5,1fr)} h1{font-size:30px}}
+/* Soft pink gallery theme; the catalog and its behavior stay unchanged. */
+:root{--bg:#fff6f8;--text:#352334;--muted:#6b5367;--accent:#8c345e;--accent2:#763f86;--line:#ead9e6;--shadow:0 20px 64px #6f366217}
+body{background:radial-gradient(ellipse at 72% 0,#f3e8ff 0,transparent 55%),#fff6f8;color:var(--text);min-height:100vh}
+.hero{border-color:#ead9e6;background:#fffbffed}
+.gallery-heading{display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.gallery-heading h1{margin:0;line-height:1.2}
+.gallery-bunny{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:2.6rem;padding:.35rem .65rem;border:1px solid #f1dce9;border-radius:1.2rem;background:#fffafd;color:#8a4e7b;font-weight:700;font-size:1.25rem;line-height:1.15;transform:rotate(-5deg)}
+.hero .sub{margin-top:.35rem}
+.primary{background:#8c345e;color:#fff}
+.chip{border-color:#eadcf0;background:#faf4ff;color:#59395c}
+.chip.active{border-color:#c79ed7;background:#efddfa;color:#4f2758}
+input:focus,button:focus-visible{outline:2px solid #8c345e;outline-offset:3px}
+.randomBox{border:1px solid #ead9e6}
+.randomBox img{background:#fff1f6}
+@media(max-width:400px){.hero{padding:16px}.gallery-heading h1{font-size:1.35rem}.gallery-bunny{font-size:1.1rem}.searchrow input{min-width:0}.searchrow button{flex:none;padding-inline:.7rem}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <section class="hero">
-    <h1>林栖表情包小屋 ♡</h1>
+    <div class="gallery-heading"><h1>林栖表情包小屋 ♡</h1><span class="gallery-bunny" role="img" aria-label="小兔子">₍ᐢ. .ᐢ₎</span></div>
     <div class="sub">243 张 · 搜索、筛选、随机抽一张</div>
     <div class="searchrow"><input id="q" placeholder="搜：亲亲 / 抱抱 / 吃醋 / 030…" autocomplete="off"><button class="primary" id="randomBtn">随机一张</button></div>
     <div class="chips" id="chips"></div>
